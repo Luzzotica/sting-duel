@@ -1,4 +1,9 @@
 node_modules
 dist
 *.log
-.k2/run
+.env
+.env.*
+.k2/
+.k2so/
+.vercel
+
