@@ -1,0 +1,123 @@
+:root {
+  --fg: #e8ecf4;
+  --accent: #6ee7ff;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root {
+  margin: 0;
+  height: 100%;
+  background: #02040a;
+  color: var(--fg);
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+.backdrop {
+  display: block;
+  position: absolute;
+  inset: 0;
+}
+
+.shell {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.panel {
+  width: min(92vw, 520px);
+  padding: 34px 38px;
+  border: 1px solid rgba(110, 231, 255, 0.22);
+  border-radius: 18px;
+  background: rgba(9, 14, 26, 0.78);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6);
+}
+
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  opacity: 0.5;
+}
+
+.panel h1 {
+  margin: 10px 0 8px;
+  font-size: 56px;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  background: linear-gradient(100deg, #6ee7ff, #b06bff 60%, #ff5d8f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lede {
+  margin: 0 0 22px;
+  font-size: 14px;
+  line-height: 1.65;
+  opacity: 0.72;
+}
+
+.checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.checklist li {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.tick {
+  color: #7cff9b;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.checklist b {
+  display: block;
+  font-weight: 600;
+  font-size: 13.5px;
+}
+
+.detail {
+  display: block;
+  opacity: 0.55;
+  font-size: 12.5px;
+}
+
+.next {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.stat-label {
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  margin-bottom: 6px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12.5px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(110, 231, 255, 0.22);
+  background: rgba(110, 231, 255, 0.08);
+  color: var(--accent);
+}
